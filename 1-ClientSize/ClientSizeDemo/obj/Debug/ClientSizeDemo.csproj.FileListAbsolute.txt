@@ -1,0 +1,6 @@
+D:\SoftwareOpen\law_IN\github\winforms-hidden-properties-casebook\1-ClientSize\ClientSizeDemo\bin\Debug\ClientSizeDemo.exe
+D:\SoftwareOpen\law_IN\github\winforms-hidden-properties-casebook\1-ClientSize\ClientSizeDemo\bin\Debug\ClientSizeDemo.pdb
+D:\SoftwareOpen\law_IN\github\winforms-hidden-properties-casebook\1-ClientSize\ClientSizeDemo\obj\Debug\ClientSizeDemo.csproj.AssemblyReference.cache
+D:\SoftwareOpen\law_IN\github\winforms-hidden-properties-casebook\1-ClientSize\ClientSizeDemo\obj\Debug\ClientSizeDemo.csproj.CoreCompileInputs.cache
+D:\SoftwareOpen\law_IN\github\winforms-hidden-properties-casebook\1-ClientSize\ClientSizeDemo\obj\Debug\ClientSizeDemo.exe
+D:\SoftwareOpen\law_IN\github\winforms-hidden-properties-casebook\1-ClientSize\ClientSizeDemo\obj\Debug\ClientSizeDemo.pdb
